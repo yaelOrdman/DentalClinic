@@ -1,0 +1,4 @@
+T:\Group A\C#\.net\יעל אורדמן\DentlClinic\DentalClinic.data\obj\Debug\net8.0\DentalClinic.Data.csproj.AssemblyReference.cache
+T:\Group A\C#\.net\יעל אורדמן\DentlClinic\DentalClinic.data\obj\Debug\net8.0\DentalClinic.Data.AssemblyInfoInputs.cache
+T:\Group A\C#\.net\יעל אורדמן\DentlClinic\DentalClinic.data\obj\Debug\net8.0\DentalClinic.Data.AssemblyInfo.cs
+T:\Group A\C#\.net\יעל אורדמן\DentlClinic\DentalClinic.data\obj\Debug\net8.0\DentalClinic.Data.csproj.CoreCompileInputs.cache
